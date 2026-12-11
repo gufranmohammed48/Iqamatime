@@ -99,6 +99,14 @@ npx cap open ios      # Xcode (macOS only)
 
 Step-by-step iPhone guides are in [`IOS-SETUP.md`](IOS-SETUP.md) and [`store/apple-handover/START-HERE.md`](store/apple-handover/START-HERE.md).
 
+**Tests:**
+
+```bash
+npm test
+```
+
+Unit tests for the schedule engine live in [`tests/`](tests/). They use Node's built-in test runner, so there is nothing extra to install. They check time parsing, daylight saving switch days, sunset and adhan math, the minimum gap after the adhan, and that every listed masjid has five iqamah times in order for every day of 2026 to 2028.
+
 **Releasing a web update:** bump `VERSION` in `sw.js`, or installed copies will keep serving the cached files.
 
 ## CI
@@ -107,6 +115,7 @@ Step-by-step iPhone guides are in [`IOS-SETUP.md`](IOS-SETUP.md) and [`store/app
 |---|---|
 | `android.yml` | Builds a debug APK |
 | `android-release.yml` | Builds a signed release AAB for Google Play. The keystore and passwords come from GitHub Secrets and are never committed |
+| `test.yml` | Runs the schedule engine unit tests on every push and pull request |
 | `ios-check.yml` | Builds for the iPhone simulator on a macOS runner, so iOS breakage shows up without a Mac |
 
 ## Adding a masjid
@@ -115,7 +124,6 @@ Copy `masjids/_template.json`, fill in the details and schedule, add a line to `
 
 ## Roadmap
 
-- Unit tests for the schedule engine: rule matching, DST boundaries, sun and adhan math
 - Type checking with JSDoc and `tsc --checkJs`
 - An admin page for regular weekly times, not just Ramadan and Eid
 - Home-screen widgets for Android and iOS
