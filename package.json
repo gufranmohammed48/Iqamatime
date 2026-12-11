@@ -5,7 +5,8 @@
     "main":  "app.js",
     "scripts":  {
                     "build":  "node scripts/build-www.js",
-                    "sync":  "node scripts/build-www.js \u0026\u0026 cap sync"
+                    "sync":  "node scripts/build-www.js \u0026\u0026 cap sync",
+                    "test":  "node --test"
                 },
     "repository":  {
                        "type":  "git",
