@@ -11,7 +11,7 @@ Iqamah (congregation) times for South Florida masjids: today's times, a countdow
 
 - **Web:** https://gufranmohammed48.github.io/Iqamatime/
 - **Android:** Google Play (closed testing)
-- **iPhone:** App Store, version 1.2
+- **iPhone:** version 1.2, being prepared for the App Store
 - **Masjids:** IMOF Masjid (Hollywood), Masjid As-Sunnah (Miami), Masjid e Khaleel (Davie)
 
 ## Features
@@ -121,3 +121,7 @@ Copy `masjids/_template.json`, fill in the details and schedule, add a line to `
 - Home-screen widgets for Android and iOS
 - Arabic and Urdu translations
 - More masjids in Broward and Miami-Dade
+
+## License
+
+The code is under the [MIT License](LICENSE). The adhan recordings (`adhan.mp3`, `adhan-short.mp3` and their copies in `android/` and `ios/`) are third-party audio and are not covered by it.
