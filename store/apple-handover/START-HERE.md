@@ -17,7 +17,7 @@ Iqama Time shows iqamah times for South Florida masjids, counts down to the next
 ## Facts you will need
 
 - **App name:** Iqama Time
-- **Bundle ID:** `com.gufran.iqamatime` (already set in the Xcode project; Android uses `com.mohammed.iqamatime`)
+- **Bundle ID:** `com.hassan.iqamatime` (already set in the Xcode project; Android uses `com.mohammed.iqamatime`)
 - **Version:** 1.1, build 1
 - **Source code:** https://github.com/gufranmohammed48/Iqamatime (public)
 - **Privacy policy:** https://gufranmohammed48.github.io/Iqamatime/privacy.html
@@ -49,7 +49,7 @@ Xcode opens. The first time it downloads packages ("Resolving packages"); keep t
 Click **App** (blue icon at the top left) → target **App** → **Signing & Capabilities**:
 - Tick **Automatically manage signing**
 - **Team:** your team
-- **Bundle Identifier:** `com.gufran.iqamatime` (leave as is)
+- **Bundle Identifier:** `com.hassan.iqamatime` (leave as is)
 
 ### 3. Test it
 Choose an iPhone Pro Max simulator at the top and press **Run** (▶). Check: pick a masjid, the times show, swipe the week table, Settings → "Test my reminder".
@@ -60,7 +60,7 @@ Already done: upload the 6 images from `iphone-screenshots/` in App Store Connec
 ### 5. Create the app in App Store Connect
 https://appstoreconnect.apple.com → **My Apps → + → New App**
 - Platform iOS, name **Iqama Time**, language English (U.S.)
-- Bundle ID `com.gufran.iqamatime`, SKU anything (for example `iqamatime001`)
+- Bundle ID `com.hassan.iqamatime`, SKU anything (for example `iqamatime001`)
 
 Then paste everything from **`appstore-listing.md`**: subtitle, promotional text, keywords, description, URLs, category (Lifestyle), age rating (all No → 4+), App Privacy (**Data Not Collected**), review notes. Upload the icon if asked and the screenshots from `iphone-screenshots/`.
 

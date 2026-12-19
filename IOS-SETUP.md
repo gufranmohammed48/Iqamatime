@@ -7,7 +7,7 @@ Developer sign-in, and steps marked 📄 may show terms to accept.
 | | |
 |---|---|
 | App name | Iqama Time |
-| Bundle ID / App ID | `com.gufran.iqamatime` (iPhone only; Android is `com.mohammed.iqamatime`) |
+| Bundle ID / App ID | `com.hassan.iqamatime` (iPhone only; Android is `com.mohammed.iqamatime`) |
 | Version / build | 1.2 / 1 (Xcode: target App → General → Identity) |
 | Devices | iPhone only, iOS 15 or later |
 | Capabilities | none (reminders are local notifications: no Push, iCloud or Sign in with Apple) |
@@ -35,7 +35,7 @@ Later updates: `git pull` then `npm run sync` before building.
 developer.apple.com → Account → **Certificates, IDs & Profiles → Identifiers → +**
 → **App IDs** → **App** → Continue
 - Description: `Iqama Time`
-- Bundle ID: **Explicit** → `com.gufran.iqamatime`
+- Bundle ID: **Explicit** → `com.hassan.iqamatime`
 - Capabilities: leave all unticked → Continue → **Register**
 
 (Xcode can also create it automatically in step 3, but registering it first makes it appear in
@@ -46,7 +46,7 @@ App Store Connect in step 4.)
 2. Click **App** (blue icon, top of the left list) → target **App** → **Signing & Capabilities**:
    - Tick **Automatically manage signing**
    - **Team**: your paid team (not "Personal Team")
-   - **Bundle Identifier**: `com.gufran.iqamatime` (already set in the project)
+   - **Bundle Identifier**: `com.hassan.iqamatime` (already set in the project)
 3. Xcode creates the development certificate and profile itself. The **Apple Distribution**
    certificate and App Store profile are created automatically when you upload (step 6).
    You do not need to make certificates by hand on the website.
@@ -54,7 +54,7 @@ App Store Connect in step 4.)
 ## 4. 🔑 📄 Create the app record in App Store Connect
 appstoreconnect.apple.com → **Apps → + → New App**
 - Platform **iOS**, Name **Iqama Time**, Primary language **English (U.S.)**
-- Bundle ID: choose `com.gufran.iqamatime`
+- Bundle ID: choose `com.hassan.iqamatime`
 - SKU: `iqamatime001`, User access: **Full access** → **Create**
 
 If App Store Connect shows agreements to accept (**Business → Agreements**), only the free-app
